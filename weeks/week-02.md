@@ -1,12 +1,15 @@
 # Week 2: Rust's building blocks
 
 **This week's goal**
+
 By the end of this week, you'll understand variables, data types, functions and control flow, and you'll make your first open source contribution: a pull request to the Rust Bloom projects repo with a program you wrote yourself.
 
 **Time needed**
+
 About 3.5 to 4 hours across the week. Go at your own pace.
 
 **Before you start**
+
 Finish Week 1 first. If you're still on it, that's fine. Carry on from where you are and join us when you're ready.
 
 **This week's steps**
@@ -18,6 +21,7 @@ Finish Week 1 first. If you're still on it, that's fine. Carry on from where you
 6. Submit it with a pull request · 30 min
 
 **How to use this guide**
+
 Work through the steps below in order, and move on when you reach **Done when**.
 Stuck at any point? Ask in **#ask-anything** on our Discord.
 
@@ -60,16 +64,19 @@ Time: 20 minutes
 
 **What to do**
 1. Open your terminal and run:
-```
-cargo install rustlings
-```
+
+   ```
+   cargo install rustlings
+   ```
+
    This takes several minutes and may look stuck. It isn't. Let it finish.
 2. Then run these one at a time:
-```
-rustlings init
-cd rustlings
-rustlings
-```
+
+   ```
+   rustlings init
+   cd rustlings
+   rustlings
+   ```
 3. Open the **rustlings** folder in VS Code (File → Open Folder). The exercises are in the **exercises** folder.
 
 **Done when** Rustlings is running in your terminal and showing the first exercise.
@@ -80,9 +87,11 @@ rustlings
 Time: 45 minutes
 
 **How it works**
+
 Keep Rustlings running in your terminal. It shows you one exercise at a time. Open that file in VS Code, fix the code, and save. Rustlings checks it automatically and moves you to the next one.
 
 **What to do**
+
 Work through these four topics:
 - **intro**
 - **variables**
@@ -102,6 +111,7 @@ Work through these four topics:
 Time: 30 minutes
 
 **What to build**
+
 A small program that converts temperatures from Celsius to Fahrenheit, using only what you learned in chapter 3.
 
 **Your program should:**
@@ -113,7 +123,7 @@ A small program that converts temperatures from Celsius to Fahrenheit, using onl
 2. Write your program in `src/main.rs`, then run it with `cargo run`.
 3. Keep the code. You'll submit it in the next step.
 
-**Hint:** use `f64` for temperatures so you can have decimals, like 36.6.
+**Hint:** use `f64` for temperatures so you can have decimals, like 36.6. Write whole numbers with a decimal point too, like `25.0`, or Rust will treat them as a different type.
 
 **Done when** your program prints a converted temperature for each value.
 

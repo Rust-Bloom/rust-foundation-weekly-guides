@@ -1,9 +1,11 @@
 # Week 1: Install Rust and write your first programs
 
 **This week's goal**
+
 By the end of this week, you'll have Rust installed and you'll have written and run your first two Rust programs.
 
 **Time needed**
+
 About 2.5 to 3 hours across the week. Go at your own pace. If you need longer, that's completely fine.
 
 **This week's steps**
@@ -15,8 +17,9 @@ About 2.5 to 3 hours across the week. Go at your own pace. If you need longer, t
 6. Check in with the community · 5 min
 
 **How to use this guide**
+
 Work through the steps below in order, and move on when you reach **Done when**.
-Stuck at any point? Ask in **#ask-anything** on our Discord. Nobody gets left behind
+Stuck at any point? Ask in **#ask-anything** on our Discord. Nobody gets left behind.
 
 ## Step 1 · Install Rust
 Time: 30–45 minutes
@@ -32,6 +35,7 @@ Time: 30–45 minutes
 - **Linux (Ubuntu):** first run `sudo apt install build-essential`. Then use the command from <https://rustup.rs>.
 
 **Check it worked**
+
 Close your terminal, open it again, and type these one at a time:
 ```
 rustc --version
@@ -41,6 +45,7 @@ cargo --version
 **Done when** both commands show a version number.
 
 **Stuck?** Post in **#ask-anything** with your system (Windows, Mac or Linux) and a screenshot of the error.
+
 **Can't install yet, or low on data?** Use <https://play.rust-lang.org> in your browser for now. You can still do steps 3 and 4 there and install later.
 
 ## Step 2 · Set up your editor
@@ -101,13 +106,14 @@ Already have an account? You're done.
 Time: 5 minutes
 
 **What to do**
+
 Post in **#what-im-building** and tell us:
 1. Which steps you finished
 2. One thing that clicked
 3. One thing that's still confusing
 4. Your GitHub username
 
-There are no wrong answers, and it's fine if you didn't finish everything. Your check-in helps us know how to support you
+There are no wrong answers, and it's fine if you didn't finish everything. Your check-in helps us know how to support you.
 
 ## Finished early, or already know the basics?
 
@@ -117,5 +123,5 @@ Here's how to go further this week:
 2. **Read ahead:** chapter 3 of the Book, which we'll cover together next week.
 3. **Help someone** in **#ask-anything**. Explaining something is one of the best ways to really learn it.
 
-Share what you build in **#what-im-building**
+Share what you build in **#what-im-building**.
 
