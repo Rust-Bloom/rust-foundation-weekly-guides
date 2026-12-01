@@ -2,7 +2,7 @@
 
 Rust Bloom is a community for women learning Rust, building with it, and contributing to open source.
 
-This repository holds our weekly learning guides, our resources, and members' work.
+This repository holds our weekly learning guides and resources. The projects members build each week live in [Rust-Bloom/projects](https://github.com/Rust-Bloom/projects).
 
 ## Weekly guides
 

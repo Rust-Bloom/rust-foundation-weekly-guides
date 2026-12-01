@@ -1,7 +1,7 @@
 # Week 2: Rust's building blocks
 
 **This week's goal**
-By the end of this week, you'll understand variables, data types, functions and control flow, and you'll make your first open source contribution: a pull request to the Rust Bloom repo with a program you wrote yourself.
+By the end of this week, you'll understand variables, data types, functions and control flow, and you'll make your first open source contribution: a pull request to the Rust Bloom projects repo with a program you wrote yourself.
 
 **Time needed**
 About 3.5 to 4 hours across the week. Go at your own pace.
@@ -120,24 +120,30 @@ A small program that converts temperatures from Celsius to Fahrenheit, using onl
 ## Step 6 · Submit it with a pull request
 Time: 25 minutes
 
-**Why:** this is how open source works. You make a copy of a project (a fork), make your change, then ask the project to add it (a pull request). After this step, you'll have made your first open source contribution.
+**Why:** this is how open source works. You make your own copy of a project (a fork), add your change, then ask the project to include it (a pull request). After this step, you'll have made your first open source contribution, and your converter will live in the Rust Bloom projects repo for anyone to see.
 
 You'll do everything on the GitHub website. No commands needed.
 
 **What to do**
-1. Go to <https://github.com/Rust-Bloom/rust-foundation-weekly-guides> and sign in.
+1. Go to <https://github.com/Rust-Bloom/projects> and sign in.
 2. Click **Fork** at the top right, then **Create fork**. You now have your own copy of the repo.
-3. In your fork, click the **members** folder.
-4. Click **Add file**, then **Create new file**.
-5. In the file name box, type your GitHub username, then `/README.md`. For example: `adaobi-dev/README.md`. Typing the `/` creates a folder for you.
-6. Copy the template from the [members guide](../members/README.md) into the file, and fill it in with your details and your temperature converter code.
-7. Click **Commit changes**, then **Commit changes** again.
-8. Go back to the main page of your fork. You'll see a message about your change. Click **Contribute**, then **Open pull request**.
-9. Give it a title like `Add Adaobi's Week 2 submission`, then click **Create pull request**.
+3. In your fork, click **Add file**, then **Create new file**.
+4. In the file name box, type your GitHub username, then `/week-02-temperature/Cargo.toml`. For example: `adaobi-dev/week-02-temperature/Cargo.toml`. Each `/` creates a folder for you.
+5. On your computer, open `Cargo.toml` from your temperature project in VS Code. Copy everything in it and paste it into the GitHub file.
+6. Click **Commit changes**, then **Commit changes** again.
+7. Go back to the main page of your fork and click **Add file**, then **Create new file** again.
+8. This time, name the file with your username, then `/week-02-temperature/src/main.rs`. For example: `adaobi-dev/week-02-temperature/src/main.rs`.
+9. Copy everything from your `src/main.rs`, paste it in, and click **Commit changes**, then **Commit changes** again.
+10. Go back to the main page of your fork. You'll see a message about your changes. Click **Contribute**, then **Open pull request**.
+11. Give it a title like `Add Adaobi's Week 2 temperature converter`, then click **Create pull request**.
 
-**Done when** you can see your pull request in the **Pull requests** tab of the Rust Bloom repo.
+Only those two files are needed. Don't upload the `target` folder: it's created on your computer when you run your code, and it doesn't belong in the repo.
 
-**What happens next:** someone from the Rust Bloom team will review it. We might leave a comment or suggestion. That's normal in open source, and it's part of learning. Once it's approved, it's merged, and your work is part of the Rust Bloom repo.
+**Done when** you can see your pull request in the **Pull requests** tab of <https://github.com/Rust-Bloom/projects>.
+
+**Automatic checks:** GitHub checks that your files are in your own folder and that your project builds. A green tick means all is well. A red cross means something needs fixing: click **Details** to see what, fix it in your fork, and the checks run again by themselves.
+
+**What happens next:** someone from the Rust Bloom team will review it. We might leave a comment or suggestion. That's normal in open source, and it's part of learning. Once it's approved, it's merged, and your project is part of the Rust Bloom projects repo.
 
 **Check in:** post the link to your pull request in **#what-im-building**, and tell us one thing that clicked this week and one thing that's still confusing.
 
