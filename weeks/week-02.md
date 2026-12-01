@@ -15,7 +15,7 @@ Finish Week 1 first. If you're still on it, that's fine. Carry on from where you
 3. Install Rustlings · 20 min
 4. Practise with Rustlings · 45 min
 5. Write a temperature converter · 30 min
-6. Submit it with a pull request · 25 min
+6. Submit it with a pull request · 30 min
 
 **How to use this guide**
 Work through the steps below in order, and move on when you reach **Done when**.
@@ -118,24 +118,46 @@ A small program that converts temperatures from Celsius to Fahrenheit, using onl
 **Done when** your program prints a converted temperature for each value.
 
 ## Step 6 · Submit it with a pull request
-Time: 25 minutes
+Time: 30 minutes
 
 **Why:** this is how open source works. You make your own copy of a project (a fork), add your change, then ask the project to include it (a pull request). After this step, you'll have made your first open source contribution, and your converter will live in the Rust Bloom projects repo for anyone to see.
 
 You'll do everything on the GitHub website. No commands needed.
 
-**What to do**
+**Part 1: Make your own copy**
 1. Go to <https://github.com/Rust-Bloom/projects> and sign in.
-2. Click **Fork** at the top right, then **Create fork**. You now have your own copy of the repo.
+2. Click **Fork** at the top right, then **Create fork**. You now have your own copy of the repo, at `github.com/your-username/projects`.
+
+**Part 2: Create your folder**
+
+Your work goes in a folder named exactly like your GitHub username, with a folder for this week's project inside it:
+```
+your-username/
+  week-02-temperature/
+    Cargo.toml
+    src/
+      main.rs
+```
+GitHub doesn't let you create an empty folder. Instead, you create your folders by typing them into the name of your first file, with a `/` after each folder name. Your folders appear as soon as you save that file.
+
 3. In your fork, click **Add file**, then **Create new file**.
-4. In the file name box, type your GitHub username, then `/week-02-temperature/Cargo.toml`. For example: `adaobi-dev/week-02-temperature/Cargo.toml`. Each `/` creates a folder for you.
+4. In the file name box, type your GitHub username, then `/`. You'll see it turn into a folder. Then type `week-02-temperature/` and it becomes a second folder. Finally type `Cargo.toml`.
+   For example, if your username is `adaobi-dev`, the full name is `adaobi-dev/week-02-temperature/Cargo.toml`.
 5. On your computer, open `Cargo.toml` from your temperature project in VS Code. Copy everything in it and paste it into the GitHub file.
-6. Click **Commit changes**, then **Commit changes** again.
-7. Go back to the main page of your fork and click **Add file**, then **Create new file** again.
-8. This time, name the file with your username, then `/week-02-temperature/src/main.rs`. For example: `adaobi-dev/week-02-temperature/src/main.rs`.
-9. Copy everything from your `src/main.rs`, paste it in, and click **Commit changes**, then **Commit changes** again.
-10. Go back to the main page of your fork. You'll see a message about your changes. Click **Contribute**, then **Open pull request**.
+6. Click **Commit changes**, then **Commit changes** again. Your folders now exist in your fork.
+
+**Part 3: Add your code**
+
+7. Click into your `week-02-temperature` folder, then click **Add file**, then **Create new file**.
+8. Type `src/main.rs` as the file name. The `src` folder is created the same way.
+9. Copy everything from your `src/main.rs` in VS Code, paste it in, and click **Commit changes**, then **Commit changes** again.
+
+**Part 4: Open your pull request**
+
+10. Go back to the main page of your fork. You'll see a message that your fork is ahead of Rust-Bloom/projects. Click **Contribute**, then **Open pull request**.
 11. Give it a title like `Add Adaobi's Week 2 temperature converter`, then click **Create pull request**.
+
+**Made a typo in a folder name?** Open the file, click the pencil icon to edit it, and fix the name in the file name box. GitHub moves it to the right folder when you commit.
 
 Only those two files are needed. Don't upload the `target` folder: it's created on your computer when you run your code, and it doesn't belong in the repo.
 
